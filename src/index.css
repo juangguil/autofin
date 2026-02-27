@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Esto asegura que el body ocupe todo el ancho y alto sin márgenes extra */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  display: block;
+  /* Cambiamos flex por block */
+  min-width: 100vw;
+  min-height: 100vh;
+  background-color: #020617;
+  /* El color oscuro de tu fondo */
+}
